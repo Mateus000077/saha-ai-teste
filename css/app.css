@@ -190,3 +190,6 @@ h1{font-size:38px}h2{font-size:26px}
 .app{flex-direction:row}.nav{order:-1;width:112px;flex:none;grid-template-columns:1fr;grid-auto-rows:min-content;align-content:center;gap:16px;padding:20px 8px;box-shadow:0 0 0 1px var(--line)}.nav button{min-height:62px}.nav .cam{width:70px;height:62px}
 .ph.rv{height:min(320px,38vh)}.ph.rv.art{height:min(300px,34vh)}.hero .dish{width:min(480px,46vh)}
 }
+
+/* itens do prato */
+.pz{height:7px;border-radius:4px;background:var(--line);overflow:hidden;margin:7px 0 1px}.pz i{display:block;height:100%;border-radius:4px;background:var(--em2)}.its .it .row>.gr{font-size:16.5px}
